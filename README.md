@@ -1,8 +1,11 @@
 The mod is disabled by default. You can go to Mod Setting to enable it.	
 
 Required mods:
+
 -Harmony
+
 -RJW
+
 -RJW Sexperience
   
 This is a Harmony patch that adds Sex skill from RJW Sexperience into the calculation when increasing severity of BrokenHediff.
