@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>SexSkillBoostsBreakingProgress</name>
+  <author>huy</author>
+  <supportedVersions>
+	<li>1.5</li>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>rim.job.world</packageId>
+      <displayName>RimJobWorld</displayName>
+      <downloadUrl>https://gitgud.io/Ed86/rjw</downloadUrl>
+    </li>
+	<li>
+      <packageId>rjw.sexperience</packageId>
+      <displayName>RJW Sexperience</displayName>
+      <downloadUrl>https://gitgud.io/amevarashi/rjw-sexperience</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>rim.job.world</li>
+	<li>rjw.sexperience</li>
+  </loadAfter>
+  <packageId>rjw.SSBBP</packageId>
+  <description>
+		The mod is disabled by default. You can go to Mod Setting to enable it.	
+  
+		This is a Harmony patch that adds Sex skill from RJW Sexperience into the calculation when increasing severity of BrokenHediff.
+		For example: To max out BrokenHediff of a pawn who having both Tough and Iron-will traits, a single attacker pawn with Sex skill level 20 only needs about 55 times of assaults instead of normally over 333 times (which is almost impossible because severity also decreases over time).
+		
+		How much impact of Sex skill factor also can be adjusted in mod setting.			
+  </description>
+</ModMetaData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<!-- Settings -->
+	<SSBBPSettings>Sex skill boosts breaking progress</SSBBPSettings>
+	<SSBBPSettingsCost>Sex skill factor divider: /{0}</SSBBPSettingsCost>
+	<SSBBPSettingsCostTooltip>Default = 200 (pawn with sex skill level 20 will need about 55 times to max out BrokenHediff of a pawn having both Tough and Iron-will traits).
+
+Higher values = Longer time needed. Very low values can be used for testing.
+
+Value zero will count as 1.</SSBBPSettingsCostTooltip>
+	<SSBBPSettings_EnableToggle>Enable this mod</SSBBPSettings_EnableToggle>
+	<SSBBPSettings_EnableToggleTooltip>Check to enable adding Sex skill factor of initiator pawn into calculating BrokenHediff severity.</SSBBPSettings_EnableToggleTooltip>
+	
+	<SSBBPSettings_EnableLog>Enable writing log messages in Debug Console</SSBBPSettings_EnableLog>	
+</LanguageData>
