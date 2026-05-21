@@ -11,5 +11,8 @@ Value zero will count as 1.</SSBBPSettingsCostTooltip>
 	<SSBBPSettings_EnableToggle>Enable this mod</SSBBPSettings_EnableToggle>
 	<SSBBPSettings_EnableToggleTooltip>Check to enable adding Sex skill factor of initiator pawn into calculating BrokenHediff severity.</SSBBPSettings_EnableToggleTooltip>
 	
+	<SSBBPSettings_IgnoreMasochistToggle>Ignore masochist pawns.</SSBBPSettings_IgnoreMasochistToggle>
+	<SSBBPSettings_IgnoreMasochistToggleTooltip>Check this to make this mod ignores masochist pawns. They can still get broken by RJW main code, but broking speed won't get boosted by aggressor's sex skill.</SSBBPSettings_IgnoreMasochistToggleTooltip>
+	
 	<SSBBPSettings_EnableLog>Enable writing log messages in Debug Console</SSBBPSettings_EnableLog>	
 </LanguageData>
