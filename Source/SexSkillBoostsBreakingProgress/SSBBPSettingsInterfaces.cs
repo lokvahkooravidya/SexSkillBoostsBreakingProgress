@@ -29,7 +29,7 @@ namespace SSBBP
                 SSBBPSettings.SexSkillDivider = GenMath.RoundTo(divider, 50f);
                 listing_Standard.Gap(12f);
 
-                listing_Standard.CheckboxLabeled("SSBBPSettings_IgnoreMasochistToggle".Translate(), ref SSBBPSettings.SSBBP_Toggle, "SSBBPSettings_IgnoreMasochistToggleTooltip".Translate());
+                listing_Standard.CheckboxLabeled("SSBBPSettings_IgnoreMasochistToggle".Translate(), ref SSBBPSettings.SSBBP_IgnoreMasochist, "SSBBPSettings_IgnoreMasochistToggleTooltip".Translate());
                 listing_Standard.Gap(12f);
 
                 listing_Standard.CheckboxLabeled("SSBBPSettings_EnableLog".Translate(), ref SSBBPSettings.SSBBP_Log);
