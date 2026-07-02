@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <SSBBPSettings>性技巧加速精神崩溃进度</SSBBPSettings>
+    <SSBBPSettingsCost>性技巧影响因子除数：/{0}</SSBBPSettingsCost>
+    <SSBBPSettingsCostTooltip>默认值 = 200（性技巧为 20 级的角色，大约需要 55 次才能将一个同时拥有“坚韧”和“铁壁意志”特质的角色刷满 BrokenHediff）。
+
+数值越高 = 所需时间越长。极低的值可用于测试。
+
+数值为 0 时将被视为 1。</SSBBPSettingsCostTooltip>
+    <SSBBPSettings_EnableToggle>启用此模组</SSBBPSettings_EnableToggle>
+    <SSBBPSettings_EnableToggleTooltip>勾选此项，在计算 BrokenHediff 严重程度时，将发起者的性技巧加成纳入计算。</SSBBPSettings_EnableToggleTooltip>
+    
+    <SSBBPSettings_IgnoreMasochistToggle>忽略受虐狂角色</SSBBPSettings_IgnoreMasochistToggle>
+    <SSBBPSettings_IgnoreMasochistToggleTooltip>勾选此项将使本模组忽略受虐狂特质的角色。他们仍会触发 RJW 主代码的精神崩溃，但崩溃速度不会受到攻击者性技巧的加速。</SSBBPSettings_IgnoreMasochistToggleTooltip>
+    
+    <SSBBPSettings_EnableLog>启用在调试控制台写入日志消息</SSBBPSettings_EnableLog> 
+</LanguageData>
